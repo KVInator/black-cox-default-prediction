@@ -1,6 +1,3 @@
-# black-cox-default-prediction
- Predicting early defaults in corporate bonds using the Black-Cox Model, incorporating stochastic interest rates and volatility
-
 # Early Default Prediction under the Black-Cox Framework
 
 A structural credit risk project that models **early default as a first-passage event**, rather than only checking solvency at maturity. The repository combines a Black-Cox style barrier framework with Monte Carlo simulation, volatility and rate sensitivity analysis, and a cross-sectional universe of calibrated firm scenarios.
